@@ -68,12 +68,10 @@ Referenced by:
 
 ```sql
 
-codarq    | 12
-nomearq   | ruas                                    
-descricao | Cadastro de todas as ruas e avenidas do municipio
-sigla     | j14  
-dataincl  | 2003-01-01
-rotulo    | Ruas/Avenida
+ codarq |                 nomearq                  |                     descricao                     | sigla |  dataincl  |    rotulo    | tipotabela | naolibclass | naolibfunc | naolibprog | naolibform 
+--------+------------------------------------------+---------------------------------------------------+-------+------------+--------------+------------+-------------+------------+------------+------------
+     12 | ruas                                     | Cadastro de todas as ruas e avenidas do municipio | j14   | 2003-01-01 | Ruas/Avenida |          0 | t           | t          | t          | t
+
 
 ```
 
