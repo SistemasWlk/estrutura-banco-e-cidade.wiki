@@ -55,3 +55,16 @@ descricao | Código Sequencial do registro
 rotulo    | Código Sequencial
 
 ```
+
+# Exemplo
+
+`select * from ruasbairro limit 1`
+
+```sql
+
+-[ RECORD 1 ]-
+j16_codigo | 1
+j16_lograd | 1
+j16_bairro | 1
+
+```
