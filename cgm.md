@@ -74,6 +74,17 @@ Triggers:
 
 ```
 
+# Dados sobre Estrutura
+
+## Tabela
+
+```sql
+ codarq |                 nomearq                  |                                                                descricao                                                                 | sigla |  dataincl  |             rotulo             
+--------+------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------+-------+------------+--------------------------------
+     42 | cgm                                      | Cadastro geral do municipio, nesta tabela sao cadastradas todas as pessoas fisicas e juridicas que tenham algum vínculo com o município. | z01   | 2014-02-27 | Cadastro Geral de Contribuinte
+
+```
+
 # Exemplo
 
 `select * from cgm limit 1`
