@@ -63,4 +63,67 @@ Referenced by:
 
 ```
 
-# exemplo
+# Exemplo
+
+```sql
+-[ RECORD 1 ]-----+-------------------------------------
+z01_numcgm        | 114028
+z01_nome          | BERARDO ASSESSORIA CONTABIL LTDA
+z01_ender         | JOAO DOS SANTOS LEAL
+z01_numero        | 64
+z01_compl         | 
+z01_bairro        | CENTRO
+z01_munic         | MARICA
+z01_uf            | RJ
+z01_cep           | 24900760
+z01_cxpostal      | 
+z01_cadast        | 2011-10-12
+z01_telef         | (21) 2637-3037t
+z01_ident         | 
+z01_login         | 23252
+z01_incest        | 
+z01_telcel        | 
+z01_email         | neamotta@berardocontabilidade.com.br
+z01_endcon        | 
+z01_numcon        | 0
+z01_comcon        | 
+z01_baicon        | 
+z01_muncon        | 
+z01_ufcon         | 
+z01_cepcon        | 
+z01_cxposcon      | 
+z01_telcon        | 
+z01_celcon        | 
+z01_emailc        | lberardo@berardocontabilidade.com.br
+z01_nacion        | 0
+z01_estciv        | 0
+z01_profis        | 
+z01_tipcre        | 0
+z01_cgccpf        | 08602127000192
+z01_fax           | 
+z01_nasc          | 
+z01_pai           | 
+z01_mae           | 
+z01_sexo          | 
+z01_ultalt        | 2019-03-08
+z01_contato       | 
+z01_hora          | 10:38
+z01_nomefanta     | BERARDO CONTABILIDADE
+z01_cnh           | 
+z01_categoria     | 
+z01_dtemissao     | 
+z01_dthabilitacao | 
+z01_nomecomple    | BERARDO ASSESSORIA CONTABIL LTDA
+z01_dtvencimento  | 
+z01_dtfalecimento | 
+z01_escolaridade  | 
+z01_naturalidade  | 
+z01_identdtexp    | 
+z01_identorgao    | 
+z01_trabalha      | f
+z01_renda         | 
+z01_localtrabalho | 
+z01_pis           | 
+z01_obs           | HORÁRIO COMERCIAL (DE 8H ATÉ 18H)
+
+```
