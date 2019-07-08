@@ -50,9 +50,9 @@ Referenced by:
 
 ```sql
 
-                 nomearq                  |                         descricao                          | sigla |  dataincl  
-------------------------------------------+------------------------------------------------------------+-------+------------
- bairro                                   | Cadastro para identificar o nome dos bairros no município. | j13   | 2006-01-17
+ codarq |                 nomearq                  |                         descricao                          | sigla |  dataincl  
+--------+------------------------------------------+------------------------------------------------------------+-------+------------
+     11 | bairro                                   | Cadastro para identificar o nome dos bairros no município. | j13   | 2006-01-17
 
 ```
 
@@ -60,29 +60,12 @@ Referenced by:
 
 ```sql
 
-codcam    | 51
-nomecam   | j13_descr                               
-conteudo  | varchar(40)                             
-descricao | Descrição do bairro
-rotulo    | Bairro
--[ RECORD 2 ]-----------------------------------------------------------------
-codcam    | 52
-nomecam   | j13_codant                              
-conteudo  | varchar(10)                             
-descricao | Código anterior do bairro ( Utilizado para conversão de sistemas )
-rotulo    | Código Anterior
--[ RECORD 3 ]-----------------------------------------------------------------
-codcam    | 4860
-nomecam   | j13_rural                               
-conteudo  | bool                                    
-descricao | indica se o bairro é do meio Rural
-rotulo    | Rural
--[ RECORD 4 ]-----------------------------------------------------------------
-codcam    | 50
-nomecam   | j13_codi                                
-conteudo  | int4                                    
-descricao | Código do bairro
-rotulo    | Cód. do Bairro
+ codcam |                 nomecam                  |                 conteudo                 |                             descricao                              |     rotulo      
+--------+------------------------------------------+------------------------------------------+--------------------------------------------------------------------+-----------------
+     51 | j13_descr                                | varchar(40)                              | Descrição do bairro                                                | Bairro
+     52 | j13_codant                               | varchar(10)                              | Código anterior do bairro ( Utilizado para conversão de sistemas ) | Código Anterior
+   4860 | j13_rural                                | bool                                     | indica se o bairro é do meio Rural                                 | Rural
+     50 | j13_codi                                 | int4                                     | Código do bairro                                                   | Cód. do Bairro
 
 ```
 
