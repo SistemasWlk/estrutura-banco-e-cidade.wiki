@@ -55,3 +55,33 @@ Referenced by:
  bairro                                   | Cadastro para identificar o nome dos bairros no município. | j13   | 2006-01-17
 
 ```
+
+## Campos
+
+```sql
+
+codcam    | 51
+nomecam   | j13_descr                               
+conteudo  | varchar(40)                             
+descricao | Descrição do bairro
+rotulo    | Bairro
+-[ RECORD 2 ]-----------------------------------------------------------------
+codcam    | 52
+nomecam   | j13_codant                              
+conteudo  | varchar(10)                             
+descricao | Código anterior do bairro ( Utilizado para conversão de sistemas )
+rotulo    | Código Anterior
+-[ RECORD 3 ]-----------------------------------------------------------------
+codcam    | 4860
+nomecam   | j13_rural                               
+conteudo  | bool                                    
+descricao | indica se o bairro é do meio Rural
+rotulo    | Rural
+-[ RECORD 4 ]-----------------------------------------------------------------
+codcam    | 50
+nomecam   | j13_codi                                
+conteudo  | int4                                    
+descricao | Código do bairro
+rotulo    | Cód. do Bairro
+
+```
