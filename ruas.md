@@ -68,9 +68,9 @@ Referenced by:
 
 ```sql
 
- codarq |                 nomearq                  |                     descricao                     | sigla |  dataincl  |    rotulo    | tipotabela | naolibclass | naolibfunc | naolibprog | naolibform 
---------+------------------------------------------+---------------------------------------------------+-------+------------+--------------+------------+-------------+------------+------------+------------
-     12 | ruas                                     | Cadastro de todas as ruas e avenidas do municipio | j14   | 2003-01-01 | Ruas/Avenida |          0 | t           | t          | t          | t
+ codarq |                 nomearq                  |                     descricao                     | sigla |  dataincl  |    rotulo    
+--------+------------------------------------------+---------------------------------------------------+-------+------------+--------------
+     12 | ruas                                     | Cadastro de todas as ruas e avenidas do municipio | j14   | 2003-01-01 | Ruas/Avenida
 
 
 ```
