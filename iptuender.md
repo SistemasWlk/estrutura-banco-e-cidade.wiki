@@ -30,12 +30,10 @@ Foreign-key constraints:
 
 ```sql
 
--[ RECORD 1 ]---------------------------------------------------
-codarq      | 32
-nomearq     | iptuender                               
-descricao   | Cadastro de endereco de entrega dos carnes de iptu
-sigla       | j43  
-dataincl    | 2006-07-27
+ codarq |                 nomearq                  |                     descricao                      | sigla |  dataincl  
+--------+------------------------------------------+----------------------------------------------------+-------+------------
+     32 | iptuender                                | Cadastro de endereco de entrega dos carnes de iptu | j43   | 2006-07-27
+
 
 ```
 
@@ -43,66 +41,19 @@ dataincl    | 2006-07-27
 
 ```sql
 
--[ RECORD 1 ]-------------------------------------------------------
-codcam    | 162
-nomecam   | j43_matric                              
-conteudo  | int4                                    
-descricao | Código da matrícula do imóvel
-rotulo    | Matricula
--[ RECORD 2 ]-------------------------------------------------------
-codcam    | 167
-nomecam   | j43_dest                                
-conteudo  | varchar(40)                             
-descricao | Nome do destinatário do carnê
-rotulo    | Nome Destinatário
--[ RECORD 3 ]-------------------------------------------------------
-codcam    | 164
-nomecam   | j43_ender                               
-conteudo  | varchar(40)                             
-descricao | Nome do logradouro para onde quer enviar o carnê de IPTU
-rotulo    | Logradouro
--[ RECORD 4 ]-------------------------------------------------------
-codcam    | 2358
-nomecam   | j43_numimo                              
-conteudo  | int4                                    
-descricao | numero do imóvel para enviar o carnê de IPTU
-rotulo    | Número
--[ RECORD 5 ]-------------------------------------------------------
-codcam    | 2360
-nomecam   | j43_comple                              
-conteudo  | char(20)                                
-descricao | complemento do endereço
-rotulo    | complemento
--[ RECORD 6 ]-------------------------------------------------------
-codcam    | 3587
-nomecam   | j43_bairro                              
-conteudo  | varchar(40)                             
-descricao | Código do bairro
-rotulo    | Bairro
--[ RECORD 7 ]-------------------------------------------------------
-codcam    | 163
-nomecam   | j43_munic                               
-conteudo  | varchar(20)                             
-descricao | Nome da cidade do endereço de entrega.
-rotulo    | Cidade
--[ RECORD 8 ]-------------------------------------------------------
-codcam    | 166
-nomecam   | j43_uf                                  
-conteudo  | char(2)                                 
-descricao | Identificacao do estado
-rotulo    | UF
--[ RECORD 9 ]-------------------------------------------------------
-codcam    | 165
-nomecam   | j43_cep                                 
-conteudo  | char(8)                                 
-descricao | Numero do cep no correio
-rotulo    | Cep
--[ RECORD 10 ]------------------------------------------------------
-codcam    | 2359
-nomecam   | j43_cxpost                              
-conteudo  | int4                                    
-descricao | caixa postal
-rotulo    | caixa postal
+ codcam |                 nomecam                  |                 conteudo                 |                        descricao                         |      rotulo       
+--------+------------------------------------------+------------------------------------------+----------------------------------------------------------+-------------------
+    162 | j43_matric                               | int4                                     | Código da matrícula do imóvel                            | Matricula
+    167 | j43_dest                                 | varchar(40)                              | Nome do destinatário do carnê                            | Nome Destinatário
+    164 | j43_ender                                | varchar(40)                              | Nome do logradouro para onde quer enviar o carnê de IPTU | Logradouro
+   2358 | j43_numimo                               | int4                                     | numero do imóvel para enviar o carnê de IPTU             | Número
+   2360 | j43_comple                               | char(20)                                 | complemento do endereço                                  | complemento
+   3587 | j43_bairro                               | varchar(40)                              | Código do bairro                                         | Bairro
+    163 | j43_munic                                | varchar(20)                              | Nome da cidade do endereço de entrega.                   | Cidade
+    166 | j43_uf                                   | char(2)                                  | Identificacao do estado                                  | UF
+    165 | j43_cep                                  | char(8)                                  | Numero do cep no correio                                 | Cep
+   2359 | j43_cxpost                               | int4                                     | caixa postal                                             | caixa postal
+
 
 ```
 
