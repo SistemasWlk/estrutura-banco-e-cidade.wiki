@@ -85,6 +85,75 @@ Triggers:
 
 ```
 
+## Campos
+
+```sql
+
+ codcam |                 nomecam                  |                 conteudo                 |                                     descricao                                     |        rotulo         
+--------+------------------------------------------+------------------------------------------+-----------------------------------------------------------------------------------+-----------------------
+    216 | z01_numcgm                               | int4                                     | Numero de Identificação do Contribuinte ou Empresa no Cadastro geral do Município | Numcgm
+    217 | z01_nome                                 | varchar(40)                              | Nome da pessoa ou Razao Social se for Empresa                                     | Nome/Razão Social
+    218 | z01_ender                                | varchar(100)                             | Endereço                                                                          | Endereço
+    732 | z01_numero                               | int4                                     | Numero do endereco                                                                | Número
+    733 | z01_compl                                | varchar(100)                             | Complemento do numero do endereco                                                 | Complemento
+    227 | z01_bairro                               | varchar(40)                              | Bairro                                                                            | Bairro
+    219 | z01_munic                                | varchar(40)                              | Município                                                                         | Município
+    220 | z01_uf                                   | varchar(2)                               | Unidade Federativa (estado)                                                       | UF
+    221 | z01_cep                                  | varchar(8)                               | CEP                                                                               | CEP
+    738 | z01_cxpostal                             | varchar(20)                              | Caixa postal do contribuinte cadastrado                                           | Caixa Postal
+    222 | z01_cadast                               | date                                     | Dia em que este registro foi cadastrado                                           | Data do cadastramento
+    223 | z01_telef                                | varchar(20)                              | Telefone                                                                          | Telefone
+    224 | z01_ident                                | varchar(20)                              | Identidade (pessoa fisica)                                                        | Identidade
+    226 | z01_login                                | int4                                     | Login do usuario que cadastrou este registro                                      | Login
+    228 | z01_incest                               | varchar(15)                              | Inscrição Estadual (pessoa juridica)                                              | Inscrição Estadual
+    229 | z01_telcel                               | varchar(20)                              | Telefone Celular                                                                  | Celular
+    230 | z01_email                                | varchar(100)                             | email                                                                             | email
+    231 | z01_endcon                               | varchar(100)                             | Endereco Comercial                                                                | Endereco Comercial
+    734 | z01_numcon                               | int4                                     | Numero do endereco comercial                                                      | Numero
+    735 | z01_comcon                               | varchar(20)                              | Complemento do numero do endereco comercial                                       | Complemento
+    233 | z01_baicon                               | varchar(40)                              | Bairro do endereco comercial                                                      | Bairro
+    232 | z01_muncon                               | varchar(40)                              | Municipio do endereco comercial                                                   | Municipio Comercial
+    234 | z01_ufcon                                | varchar(2)                               | Estado do endereco comercial para localização do contribuinte                     | Estado Comercial
+    235 | z01_cepcon                               | varchar(8)                               | CEP do endereco comercial                                                         | CEP 
+    739 | z01_cxposcon                             | varchar(20)                              | caixa postal do endereco comercial do contribuinte                                | Caixa Postal
+    236 | z01_telcon                               | varchar(20)                              | Telefone comercial                                                                | Telefone comercial
+    237 | z01_celcon                               | varchar(20)                              | Celular comercial                                                                 | Celular comercial
+    238 | z01_emailc                               | varchar(100)                             | email comercial                                                                   | email comercial
+    239 | z01_nacion                               | int4                                     | Codigo da nacionalidade                                                           | Nacionalidade
+    240 | z01_estciv                               | int4                                     | Estado civil (pessoa fisica)                                                      | Estado civil
+    241 | z01_profis                               | varchar(40)                              | Profissao (pessoa fisica)                                                         | Profissão
+    242 | z01_tipcre                               | int4                                     | 1=administracao publica\r                                                        +| Tipo de credor
+        |                                          |                                          | 2=privada                                                                         | 
+   1126 | z01_cgccpf                               | varchar(14)                              | Código do CNPJ quando empresa ou Código do CPF quando pessoa física               | CNPJ/CPF
+   6736 | z01_fax                                  | varchar(20)                              | Fax                                                                               | Fax
+   6737 | z01_nasc                                 | date                                     | Data de Nascimento                                                                | Nascimento
+   6738 | z01_pai                                  | varchar(40)                              | Pai                                                                               | Pai
+   6739 | z01_mae                                  | varchar(40)                              | Mãe                                                                               | Mãe
+   6740 | z01_sexo                                 | varchar(1)                               | Sexo                                                                              | Sexo
+   6741 | z01_ultalt                               | date                                     | Última Alteração                                                                  | Última Alteração
+   6742 | z01_contato                              | varchar(40)                              | Contato,nome do responsavel.                                                      | Contato
+   6743 | z01_hora                                 | varchar(5)                               | Hora do Cadastramento                                                             | Hora do Cadastramento
+   6749 | z01_nomefanta                            | varchar(100)                             | Nome Fantasia da empresa                                                          | Nome Fantasia
+   7294 | z01_cnh                                  | varchar(20)                              | Número da carteira de motorista                                                   | CNH
+   7295 | z01_categoria                            | varchar(2)                               | Categoria da carteira de motorista                                                | Categoria CNH
+   7296 | z01_dtemissao                            | date                                     | Data emissao da carteira de motorista                                             | Emissão CNH
+   7297 | z01_dthabilitacao                        | date                                     | Data da primeira CNH                                                              | Primeira CNH
+   7309 | z01_nomecomple                           | varchar(100)                             | Nome Completo                                                                     | Nome Completo
+   7344 | z01_dtvencimento                         | date                                     | Data Vencimento CNH                                                               | Vencimento CNH
+  14490 | z01_dtfalecimento                        | date                                     | Falecimento                                                                       | Falecimento
+  17088 | z01_escolaridade                         | varchar(50)                              | Escolaridade                                                                      | Escolaridade
+  17087 | z01_naturalidade                         | varchar(100)                             | Naturalidade                                                                      | Naturalidade
+  17086 | z01_identdtexp                           | date                                     | Data de Expedição                                                                 | Data Expedição
+  17085 | z01_identorgao                           | varchar(50)                              | Orgao emisso                                                                      | Orgão Emissor
+  17101 | z01_localtrabalho                        | varchar(100)                             | Local de Trabalho                                                                 | Local de Trabalho
+  17100 | z01_renda                                | float4                                   | Renda                                                                             | Renda
+  17099 | z01_trabalha                             | bool                                     | Trabalha                                                                          | Trabalha
+  17520 | z01_pis                                  | varchar(11)                              | Pis/Pasep/CI                                                                      | Pis/Pasep/CI
+  18201 | z01_obs                                  | text                                     | Observações                                                                       | Observações
+
+
+```
+
 # Exemplo
 
 `select * from cgm limit 1`
