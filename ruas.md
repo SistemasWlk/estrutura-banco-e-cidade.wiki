@@ -78,3 +78,65 @@ rotulo    | Ruas/Avenida
 ```
 
 ## Campos
+
+```sql
+
+codcam    | 53
+nomecam   | j14_codigo                              
+conteudo  | int4                                    
+descricao | código do logradouro cadastrado no sistema
+rotulo    | cód. Logradouro
+-[ RECORD 2 ]------------------------------------------------
+codcam    | 54
+nomecam   | j14_nome                                
+conteudo  | char(40)                                
+descricao | Descricao do logradouro do municipio
+rotulo    | Logradouro
+-[ RECORD 3 ]------------------------------------------------
+codcam    | 55
+nomecam   | j14_tipo                                
+conteudo  | int4                                    
+descricao | Tipo do logradouro (tabela ruastipo.j88_codigo)\r+
+          | 1 - Não Informado - (NI)\r                       +
+          | 2 - Alameda (AL)\r                               +
+          | 3 - Rua (R)\r                                    +
+          | 4 - Avenida (AV)\r                               +
+          | 5 - Travessa (TR)\r                              +
+          | 6 - Outros (O)\r                                 +
+          | 7 - Praça (PRC)\r                                +
+          | 8 - Rodovia (ROD)\r                              +
+          | 9 - Beco (BC)\r                                  +
+          | 10 - Estrada (EST)
+rotulo    | Tipo da Rua
+-[ RECORD 4 ]------------------------------------------------
+codcam    | 4859
+nomecam   | j14_rural                               
+conteudo  | bool                                    
+descricao | indica se a rua cadastrada é do meio Rural
+rotulo    | Rural
+-[ RECORD 5 ]------------------------------------------------
+codcam    | 7374
+nomecam   | j14_lei                                 
+conteudo  | varchar(20)                             
+descricao | Lei
+rotulo    | Lei
+-[ RECORD 6 ]------------------------------------------------
+codcam    | 7375
+nomecam   | j14_dtlei                               
+conteudo  | date                                    
+descricao | Data Lei
+rotulo    | Data Lei
+-[ RECORD 7 ]------------------------------------------------
+codcam    | 7376
+nomecam   | j14_bairro                              
+conteudo  | varchar(30)                             
+descricao | Bairro
+rotulo    | Bairro
+-[ RECORD 8 ]------------------------------------------------
+codcam    | 19865
+nomecam   | j14_obs                                 
+conteudo  | text                                    
+descricao | Campo observação da tabela ruas
+rotulo    | Observacão
+
+```
