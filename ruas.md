@@ -140,3 +140,21 @@ descricao | Campo observação da tabela ruas
 rotulo    | Observacão
 
 ```
+
+# Exemplo
+
+`select * from ruas limit 1`
+
+```sql
+
+-[ RECORD 1 ]----------------------------------------
+j14_codigo | 4080
+j14_nome   | FRANCISO FERREIRA DA COSTA              
+j14_tipo   | 3
+j14_rural  | f
+j14_lei    | 2420
+j14_dtlei  | 2012-06-25
+j14_bairro | 
+j14_obs    | 
+
+```
