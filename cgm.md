@@ -65,6 +65,8 @@ Referenced by:
 
 # Exemplo
 
+`select * from cgm limit 1`
+
 ```sql
 -[ RECORD 1 ]-----+-------------------------------------
 z01_numcgm        | 114028
