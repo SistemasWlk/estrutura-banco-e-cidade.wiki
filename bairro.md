@@ -50,8 +50,8 @@ Referenced by:
 
 ```sql
 
- codarq |                 nomearq                  |                         descricao                          | sigla |  dataincl  | rotulo | tipotabela | naolibclass | naolibfunc | naolibprog | naolibform 
---------+------------------------------------------+------------------------------------------------------------+-------+------------+--------+------------+-------------+------------+------------+------------
-     11 | bairro                                   | Cadastro para identificar o nome dos bairros no município. | j13   | 2006-01-17 |        |          0 | f           | f          | f          | f
+                 nomearq                  |                         descricao                          | sigla |  dataincl  
+------------------------------------------+------------------------------------------------------------+-------+------------
+ bairro                                   | Cadastro para identificar o nome dos bairros no município. | j13   | 2006-01-17
 
 ```
