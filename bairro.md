@@ -85,3 +85,16 @@ descricao | Código do bairro
 rotulo    | Cód. do Bairro
 
 ```
+
+# Exemplo
+
+`select * from bairro limit 1`
+
+```sql
+
+j13_codi   | 28
+j13_descr  | BALNEARIO BAMBUI
+j13_codant | 
+j13_rural  | f
+
+```
