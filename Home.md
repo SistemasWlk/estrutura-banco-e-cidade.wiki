@@ -1,7 +1,7 @@
 # Estrutura Tabelas E-cidade
 
-* [cgm](https://github.com/SistemasWlk/estrutura-banco-e-cidade/wiki/cgm)
-* [bairro](https://github.com/SistemasWlk/estrutura-banco-e-cidade/wiki/bairro)
+* [cgm](https://github.com/SistemasWlk/estrutura-banco-e-cidade/wiki/01-cgm)
+* [bairro](https://github.com/SistemasWlk/estrutura-banco-e-cidade/wiki/02-bairro)
 * [ruas](https://github.com/SistemasWlk/estrutura-banco-e-cidade/wiki/ruas)
 * [ruasbairro](https://github.com/SistemasWlk/estrutura-banco-e-cidade/wiki/ruasbairro)
 * [setorloc](https://github.com/SistemasWlk/estrutura-banco-e-cidade/wiki/setorloc)
