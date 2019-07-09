@@ -1,7 +1,7 @@
 # Estrutura Tabelas E-cidade
 
 * [cgm](https://github.com/SistemasWlk/estrutura-banco-e-cidade/wiki/cgm)
-* bairro
+* [bairro](https://github.com/SistemasWlk/estrutura-banco-e-cidade/wiki/bairro)
 * ruas
 * ruasbairro
 * setorloc
@@ -16,7 +16,6 @@
 * iptuender
 * cfiptu
 * iptubase
-* iptuender
 * iptunaogeracarnematric
 * iptuant
 * iptubaixa
