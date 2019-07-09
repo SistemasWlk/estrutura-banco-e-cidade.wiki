@@ -24,13 +24,9 @@ Referenced by:
 
 ```sql
 
--[ RECORD 1 ]--------------------------------------------------------------
-codarq      | 20
-nomearq     | loteam                                  
-descricao   | Cadastro dos Loteamentos Incluidos e liberados pelo Municipio
-sigla       | j34  
-dataincl    | 2003-01-01
-rotulo      | Loteamento
+ codarq |                 nomearq                  |                           descricao                           | sigla |  dataincl  |   rotulo   
+--------+------------------------------------------+---------------------------------------------------------------+-------+------------+------------
+     20 | loteam                                   | Cadastro dos Loteamentos Incluidos e liberados pelo Municipio | j34   | 2003-01-01 | Loteamento
 
 ```
 
@@ -38,36 +34,13 @@ rotulo      | Loteamento
 
 ```sql
 
--[ RECORD 1 ]---------------------------------------
-codcam    | 87
-nomecam   | j34_descr                               
-conteudo  | varchar(40)                             
-descricao | Descrição do loteamento
-rotulo    | Descrição
--[ RECORD 2 ]---------------------------------------
-codcam    | 88
-nomecam   | j34_areacc                              
-conteudo  | float8                                  
-descricao | Área construída do Condomínio
-rotulo    | Área Construída
--[ RECORD 3 ]---------------------------------------
-codcam    | 89
-nomecam   | j34_areapc                              
-conteudo  | float8                                  
-descricao | Área Pública do Condomínio
-rotulo    | Área Pública
--[ RECORD 4 ]---------------------------------------
-codcam    | 90
-nomecam   | j34_areato                              
-conteudo  | float8                                  
-descricao | Área total do Condomínio
-rotulo    | Área Total
--[ RECORD 5 ]---------------------------------------
-codcam    | 86
-nomecam   | j34_loteam                              
-conteudo  | int4                                    
-descricao | Código do Loteamento
-rotulo    | Cód. Loteamento
+ codcam |                 nomecam                  |                 conteudo                 |           descricao           |     rotulo      
+--------+------------------------------------------+------------------------------------------+-------------------------------+-----------------
+     87 | j34_descr                                | varchar(40)                              | Descrição do loteamento       | Descrição
+     88 | j34_areacc                               | float8                                   | Área construída do Condomínio | Área Construída
+     89 | j34_areapc                               | float8                                   | Área Pública do Condomínio    | Área Pública
+     90 | j34_areato                               | float8                                   | Área total do Condomínio      | Área Total
+     86 | j34_loteam                               | int4                                     | Código do Loteamento          | Cód. Loteamento
 
 ```
 
