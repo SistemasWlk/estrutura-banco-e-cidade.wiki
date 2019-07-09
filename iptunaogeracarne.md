@@ -25,13 +25,9 @@ Referenced by:
 
 ```sql
 
--[ RECORD 1 ]-----------------------------------------
-codarq      | 1384
-nomearq     | iptunaogeracarne                        
-descricao   | Nao gera carne
-sigla       | j66  
-dataincl    | 2006-01-23
-rotulo      | Nao gera carne
+ codarq |                 nomearq                  |   descricao    | sigla |  dataincl  |     rotulo     
+--------+------------------------------------------+----------------+-------+------------+----------------
+   1384 | iptunaogeracarne                         | Nao gera carne | j66   | 2006-01-23 | Nao gera carne
 
 ```
 
@@ -39,24 +35,11 @@ rotulo      | Nao gera carne
 
 ```sql
 
--[ RECORD 1 ]---------------------------------------
-codcam    | 8217
-nomecam   | j66_sequencial                          
-conteudo  | int4                                    
-descricao | Sequencial
-rotulo    | Sequencial
--[ RECORD 2 ]---------------------------------------
-codcam    | 8218
-nomecam   | j66_data                                
-conteudo  | date                                    
-descricao | Data de lancamento
-rotulo    | Data de lancamento
--[ RECORD 3 ]---------------------------------------
-codcam    | 8219
-nomecam   | j66_usuario                             
-conteudo  | int4                                    
-descricao | codigo do usuario
-rotulo    | Cod. Usuário
+ codcam |                 nomecam                  |                 conteudo                 |     descricao      |       rotulo       
+--------+------------------------------------------+------------------------------------------+--------------------+--------------------
+   8217 | j66_sequencial                           | int4                                     | Sequencial         | Sequencial
+   8218 | j66_data                                 | date                                     | Data de lancamento | Data de lancamento
+   8219 | j66_usuario                              | int4                                     | codigo do usuario  | Cod. Usuário
 
 ```
 
