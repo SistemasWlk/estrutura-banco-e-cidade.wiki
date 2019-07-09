@@ -21,13 +21,9 @@ Referenced by:
 
 ```sql
 
--[ RECORD 1 ]-----------------------------------------
-codarq      | 1495
-nomearq     | setorloc                                
-descricao   | setorloc
-sigla       | j05  
-dataincl    | 2006-03-24
-rotulo      | setorloc
+ codarq |                 nomearq                  | descricao | sigla |  dataincl  |  rotulo  
+--------+------------------------------------------+-----------+-------+------------+----------
+   1495 | setorloc                                 | setorloc  | j05   | 2006-03-24 | setorloc
 
 ```
 
@@ -35,24 +31,11 @@ rotulo      | setorloc
 
 ```sql
 
--[ RECORD 1 ]---------------------------------------
-codcam    | 8758
-nomecam   | j05_codigo                              
-conteudo  | int4                                    
-descricao | Código
-rotulo    | Código
--[ RECORD 2 ]---------------------------------------
-codcam    | 8759
-nomecam   | j05_descr                               
-conteudo  | varchar(40)                             
-descricao | Descrição
-rotulo    | Descrição
--[ RECORD 3 ]---------------------------------------
-codcam    | 18276
-nomecam   | j05_codigoproprio                       
-conteudo  | varchar(10)                             
-descricao | Código do setor de localização
-rotulo    | Código Próprio
+ codcam |                 nomecam                  |                 conteudo                 |           descricao            |     rotulo     
+--------+------------------------------------------+------------------------------------------+--------------------------------+----------------
+   8758 | j05_codigo                               | int4                                     | Código                         | Código
+   8759 | j05_descr                                | varchar(40)                              | Descrição                      | Descrição
+  18276 | j05_codigoproprio                        | varchar(10)                              | Código do setor de localização | Código Próprio
 
 ```
 
