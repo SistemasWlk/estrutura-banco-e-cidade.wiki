@@ -31,13 +31,9 @@ Referenced by:
 
 ```sql
 
--[ RECORD 1 ]-----------------------------------------
-codarq      | 896
-nomearq     | zonas                                   
-descricao   | Zonas fiscais
-sigla       | j50  
-dataincl    | 2004-10-19
-rotulo      | Zonas fiscais
+ codarq |                 nomearq                  |   descricao   | sigla |  dataincl  |    rotulo     
+--------+------------------------------------------+---------------+-------+------------+---------------
+    896 | zonas                                    | Zonas fiscais | j50   | 2004-10-19 | Zonas fiscais
 
 ```
 
@@ -45,18 +41,10 @@ rotulo      | Zonas fiscais
 
 ```sql
 
--[ RECORD 1 ]---------------------------------------
-codcam    | 5685
-nomecam   | j50_zona                                
-conteudo  | int8                                    
-descricao | Código da zona fiscai
-rotulo    | Código
--[ RECORD 2 ]---------------------------------------
-codcam    | 5686
-nomecam   | j50_descr                               
-conteudo  | varchar(40)                             
-descricao | Descrição da zona fiscal
-rotulo    | Descrição
+ codcam |                 nomecam                  |                 conteudo                 |        descricao         |  rotulo   
+--------+------------------------------------------+------------------------------------------+--------------------------+-----------
+   5685 | j50_zona                                 | int8                                     | Código da zona fiscai    | Código
+   5686 | j50_descr                                | varchar(40)                              | Descrição da zona fiscal | Descrição
 
 ```
 
