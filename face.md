@@ -35,13 +35,9 @@ Referenced by:
 
 ```sql
 
--[ RECORD 1 ]-------------------------------------------
-codarq      | 15
-nomearq     | face                                    
-descricao   | Cadastro das faces de quadras do municipio
-sigla       | j37  
-dataincl    | 2007-06-25
-rotulo      | Face de Quadra
+ codarq |                 nomearq                  |                 descricao                  | sigla |  dataincl  |     rotulo     
+--------+------------------------------------------+--------------------------------------------+-------+------------+----------------
+     15 | face                                     | Cadastro das faces de quadras do municipio | j37   | 2007-06-25 | Face de Quadra
 
 ```
 
@@ -49,75 +45,22 @@ rotulo      | Face de Quadra
 
 ```sql
 
--[ RECORD 1 ]----------------------------------------------------------------------------------------
-codcam    | 62
-nomecam   | j37_face                                
-conteudo  | int4                                    
-descricao | Código da face de quadra que identifica um setor, quadra e rua
-rotulo    | Cód. Face
--[ RECORD 2 ]----------------------------------------------------------------------------------------
-codcam    | 63
-nomecam   | j37_setor                               
-conteudo  | char(4)                                 
-descricao | Codigo do setor
-rotulo    | Setor
--[ RECORD 3 ]----------------------------------------------------------------------------------------
-codcam    | 64
-nomecam   | j37_quadra                              
-conteudo  | char(4)                                 
-descricao | Codigo da Quadra
-rotulo    | Quadra
--[ RECORD 4 ]----------------------------------------------------------------------------------------
-codcam    | 65
-nomecam   | j37_codigo                              
-conteudo  | int4                                    
-descricao | Código do logradouro onde a face está localizada.
-rotulo    | Logradouro
--[ RECORD 5 ]----------------------------------------------------------------------------------------
-codcam    | 66
-nomecam   | j37_lado                                
-conteudo  | char(1)                                 
-descricao | Identificacao do lado da face em relacao a numeracao\r                                   +
-          | I - Impar\r                                                                              +
-          | P - Par
-rotulo    | Lado
--[ RECORD 6 ]----------------------------------------------------------------------------------------
-codcam    | 67
-nomecam   | j37_valor                               
-conteudo  | float8                                  
-descricao | Valor do m2 da face de quadra para calculo do iptu
-rotulo    | Valor M2 terreno
--[ RECORD 7 ]----------------------------------------------------------------------------------------
-codcam    | 68
-nomecam   | j37_exten                               
-conteudo  | float8                                  
-descricao | É a distância entre as duas esquinas onde a face está localizada.
-rotulo    | Extensão
--[ RECORD 8 ]----------------------------------------------------------------------------------------
-codcam    | 69
-nomecam   | j37_profr                               
-conteudo  | float8                                  
-descricao | Valor em metros lineares da profundidade da quadra
-rotulo    | Profundidade Quadra
--[ RECORD 9 ]----------------------------------------------------------------------------------------
-codcam    | 70
-nomecam   | j37_outros                              
-conteudo  | varchar(40)                             
-descricao | Identificar dados nao constantes nos arquivos.\r                                         +
-          | Utilizado normalmente em conversao de sistemas
-rotulo    | Outros Dados
--[ RECORD 10 ]---------------------------------------------------------------------------------------
-codcam    | 807
-nomecam   | j37_vlcons                              
-conteudo  | float8                                  
-descricao | Valor do m2 a ser calculado no iptu para as construcoes de uma determinada face de quadra
-rotulo    | Valor M2 Construção
--[ RECORD 11 ]---------------------------------------------------------------------------------------
-codcam    | 5086
-nomecam   | j37_zona                                
-conteudo  | int4                                    
-descricao | Zona fiscal
-rotulo    | Zona
+ codcam |                 nomecam                  |                 conteudo                 |                                         descricao                                         |       rotulo        
+--------+------------------------------------------+------------------------------------------+-------------------------------------------------------------------------------------------+---------------------
+     62 | j37_face                                 | int4                                     | Código da face de quadra que identifica um setor, quadra e rua                            | Cód. Face
+     63 | j37_setor                                | char(4)                                  | Codigo do setor                                                                           | Setor
+     64 | j37_quadra                               | char(4)                                  | Codigo da Quadra                                                                          | Quadra
+     65 | j37_codigo                               | int4                                     | Código do logradouro onde a face está localizada.                                         | Logradouro
+     66 | j37_lado                                 | char(1)                                  | Identificacao do lado da face em relacao a numeracao\r                                   +| Lado
+        |                                          |                                          | I - Impar\r                                                                              +| 
+        |                                          |                                          | P - Par                                                                                   | 
+     67 | j37_valor                                | float8                                   | Valor do m2 da face de quadra para calculo do iptu                                        | Valor M2 terreno
+     68 | j37_exten                                | float8                                   | É a distância entre as duas esquinas onde a face está localizada.                         | Extensão
+     69 | j37_profr                                | float8                                   | Valor em metros lineares da profundidade da quadra                                        | Profundidade Quadra
+     70 | j37_outros                               | varchar(40)                              | Identificar dados nao constantes nos arquivos.\r                                         +| Outros Dados
+        |                                          |                                          | Utilizado normalmente em conversao de sistemas                                            | 
+    807 | j37_vlcons                               | float8                                   | Valor do m2 a ser calculado no iptu para as construcoes de uma determinada face de quadra | Valor M2 Construção
+   5086 | j37_zona                                 | int4                                     | Zona fiscal                                                                               | Zona
 
 ```
 
