@@ -24,12 +24,9 @@ Referenced by:
 
 ```sql
 
--[ RECORD 1 ]------------------------------------------------------------------
-codarq      | 16
-nomearq     | setor                                   
-descricao   | Cadastro dos setores que identificao os lotes incluido no sistema
-sigla       | j30  
-dataincl    | 2003-01-01
+ codarq |                 nomearq                  |                             descricao                             | sigla |  dataincl  
+--------+------------------------------------------+-------------------------------------------------------------------+-------+------------
+     16 | setor                                    | Cadastro dos setores que identificao os lotes incluido no sistema | j30   | 2003-01-01
 
 ```
 
@@ -37,30 +34,12 @@ dataincl    | 2003-01-01
 
 ```sql
 
--[ RECORD 1 ]---------------------------------------
-codcam    | 71
-nomecam   | j30_codi                                
-conteudo  | char(4)                                 
-descricao | Codigo que identifica um setor
-rotulo    | Setor
--[ RECORD 2 ]---------------------------------------
-codcam    | 72
-nomecam   | j30_descr                               
-conteudo  | varchar(40)                             
-descricao | Descricao do setor
-rotulo    | Descricao
--[ RECORD 3 ]---------------------------------------
-codcam    | 651
-nomecam   | j30_alipre                              
-conteudo  | float8                                  
-descricao | Aliquota para imóveis tipo predial
-rotulo    | Alíquota Predial
--[ RECORD 4 ]---------------------------------------
-codcam    | 652
-nomecam   | j30_aliter                              
-conteudo  | float8                                  
-descricao | Alíquota para ímóveis tipo territorial
-rotulo    | Alíquota Territorial
+ codcam |                 nomecam                  |                 conteudo                 |               descricao                |        rotulo        
+--------+------------------------------------------+------------------------------------------+----------------------------------------+----------------------
+     71 | j30_codi                                 | char(4)                                  | Codigo que identifica um setor         | Setor
+     72 | j30_descr                                | varchar(40)                              | Descricao do setor                     | Descricao
+    651 | j30_alipre                               | float8                                   | Aliquota para imóveis tipo predial     | Alíquota Predial
+    652 | j30_aliter                               | float8                                   | Alíquota para ímóveis tipo territorial | Alíquota Territorial
 
 ```
 
