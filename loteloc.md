@@ -24,13 +24,9 @@ Foreign-key constraints:
 
 ```sql
 
--[ RECORD 1 ]-----------------------------------------
-codarq      | 1494
-nomearq     | loteloc                                 
-descricao   | loteloc
-sigla       | j06  
-dataincl    | 2006-03-24
-rotulo      | loteloc
+ codarq |                 nomearq                  | descricao | sigla |  dataincl  | rotulo  
+--------+------------------------------------------+-----------+-------+------------+---------
+   1494 | loteloc                                  | loteloc   | j06   | 2006-03-24 | loteloc
 
 ```
 
@@ -38,30 +34,12 @@ rotulo      | loteloc
 
 ```sql
 
--[ RECORD 1 ]---------------------------------------
-codcam    | 8757
-nomecam   | j06_idbql                               
-conteudo  | int4                                    
-descricao | Codigo de identificacao do lote
-rotulo    | Codigo Lote
--[ RECORD 2 ]---------------------------------------
-codcam    | 8760
-nomecam   | j06_setorloc                            
-conteudo  | int4                                    
-descricao | Código
-rotulo    | Setor de Localização
--[ RECORD 3 ]---------------------------------------
-codcam    | 8761
-nomecam   | j06_quadraloc                           
-conteudo  | varchar(5)                              
-descricao | Quadra de Localização
-rotulo    | Quadra de Localização
--[ RECORD 4 ]---------------------------------------
-codcam    | 8762
-nomecam   | j06_lote                                
-conteudo  | varchar(10)                             
-descricao | Lote de Localização
-rotulo    | Lote de Localização
+ codcam |                 nomecam                  |                 conteudo                 |            descricao            |        rotulo         
+--------+------------------------------------------+------------------------------------------+---------------------------------+-----------------------
+   8757 | j06_idbql                                | int4                                     | Codigo de identificacao do lote | Codigo Lote
+   8760 | j06_setorloc                             | int4                                     | Código                          | Setor de Localização
+   8761 | j06_quadraloc                            | varchar(5)                               | Quadra de Localização           | Quadra de Localização
+   8762 | j06_lote                                 | varchar(10)                              | Lote de Localização             | Lote de Localização
 
 ```
 
