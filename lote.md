@@ -48,13 +48,9 @@ Referenced by:
 
 ```sql
 
--[ RECORD 1 ]-----------------------------------------
-codarq      | 19
-nomearq     | lote                                    
-descricao   | cadastro de Lotes do Municipio
-sigla       | j34  
-dataincl    | 2003-01-01
-rotulo      | Lotes
+ codarq |                 nomearq                  |           descricao            | sigla |  dataincl  | rotulo 
+--------+------------------------------------------+--------------------------------+-------+------------+--------
+     19 | lote                                     | cadastro de Lotes do Municipio | j34   | 2003-01-01 | Lotes
 
 ```
 
@@ -62,72 +58,19 @@ rotulo      | Lotes
 
 ```sql
 
--[ RECORD 1 ]---------------------------------------------------
-codcam    | 79
-nomecam   | j34_idbql                               
-conteudo  | int4                                    
-descricao | Código de identificação do lote
-rotulo    | Cód. Lote
--[ RECORD 2 ]---------------------------------------------------
-codcam    | 80
-nomecam   | j34_setor                               
-conteudo  | char(4)                                 
-descricao | Código do setor onde o lote está localizado
-rotulo    | Setor
--[ RECORD 3 ]---------------------------------------------------
-codcam    | 81
-nomecam   | j34_quadra                              
-conteudo  | char(4)                                 
-descricao | Identificação da Quadra onde o lote está localizado
-rotulo    | Quadra
--[ RECORD 4 ]---------------------------------------------------
-codcam    | 82
-nomecam   | j34_lote                                
-conteudo  | char(4)                                 
-descricao | Número Identificação do Lote
-rotulo    | Lote
--[ RECORD 5 ]---------------------------------------------------
-codcam    | 83
-nomecam   | j34_area                                
-conteudo  | float8                                  
-descricao | Área do lote em metros quadrados
-rotulo    | Área m2
--[ RECORD 6 ]---------------------------------------------------
-codcam    | 84
-nomecam   | j34_bairro                              
-conteudo  | int4                                    
-descricao | Código do bairro onde o lote está localizado.
-rotulo    | Cód. Bairro
--[ RECORD 7 ]---------------------------------------------------
-codcam    | 85
-nomecam   | j34_areal                               
-conteudo  | float8                                  
-descricao | Área medida pela prefeitura. Diferente da escritura.
-rotulo    | Área Medida
--[ RECORD 8 ]---------------------------------------------------
-codcam    | 2379
-nomecam   | j34_totcon                              
-conteudo  | float8                                  
-descricao | Total construído no lote
-rotulo    | Total Construído
--[ RECORD 9 ]---------------------------------------------------
-codcam    | 2380
-nomecam   | j34_zona                                
-conteudo  | int8                                    
-descricao | Zona Fiscal de enquadramento do lote
-rotulo    | Zona Fiscal
--[ RECORD 10 ]--------------------------------------------------
-codcam    | 2533
-nomecam   | j34_quamat                              
-conteudo  | int4                                    
-descricao | Número de matrículas cadastradas para este lote.
-rotulo    | Matrículas cadastradas
--[ RECORD 11 ]--------------------------------------------------
-codcam    | 15148
-nomecam   | j34_areapreservada                      
-conteudo  | float8                                  
-descricao | Area Preservada
-rotulo    | Area Preservada
+ codcam |                 nomecam                  |                 conteudo                 |                      descricao                       |         rotulo         
+--------+------------------------------------------+------------------------------------------+------------------------------------------------------+------------------------
+     79 | j34_idbql                                | int4                                     | Código de identificação do lote                      | Cód. Lote
+     80 | j34_setor                                | char(4)                                  | Código do setor onde o lote está localizado          | Setor
+     81 | j34_quadra                               | char(4)                                  | Identificação da Quadra onde o lote está localizado  | Quadra
+     82 | j34_lote                                 | char(4)                                  | Número Identificação do Lote                         | Lote
+     83 | j34_area                                 | float8                                   | Área do lote em metros quadrados                     | Área m2
+     84 | j34_bairro                               | int4                                     | Código do bairro onde o lote está localizado.        | Cód. Bairro
+     85 | j34_areal                                | float8                                   | Área medida pela prefeitura. Diferente da escritura. | Área Medida
+   2379 | j34_totcon                               | float8                                   | Total construído no lote                             | Total Construído
+   2380 | j34_zona                                 | int8                                     | Zona Fiscal de enquadramento do lote                 | Zona Fiscal
+   2533 | j34_quamat                               | int4                                     | Número de matrículas cadastradas para este lote.     | Matrículas cadastradas
+  15148 | j34_areapreservada                       | float8                                   | Area Preservada                                      | Area Preservada
 
 ```
 
