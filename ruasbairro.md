@@ -22,12 +22,10 @@ Foreign-key constraints:
 
 ```sql
 
-codarq      | 1371
-nomearq     | ruasbairro                              
-descricao   | Bairro da rua 
-sigla       | j16  
-dataincl    | 2006-01-17
-rotulo      | Bairro da rua 
+ codarq |                 nomearq                  |   descricao    | sigla |  dataincl  |     rotulo     
+--------+------------------------------------------+----------------+-------+------------+----------------
+   1371 | ruasbairro                               | Bairro da rua  | j16   | 2006-01-17 | Bairro da rua 
+
 
 ```
 
