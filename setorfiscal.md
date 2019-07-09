@@ -22,13 +22,9 @@ Referenced by:
 
 ```sql
 
--[ RECORD 1 ]-----------------------------------------
-codarq      | 1300
-nomearq     | setorfiscal                             
-descricao   | Setor Fiscal
-sigla       | j90  
-dataincl    | 2005-12-02
-rotulo      | Setor FIscal
+ codarq |                 nomearq                  |  descricao   | sigla |  dataincl  |    rotulo    
+--------+------------------------------------------+--------------+-------+------------+--------------
+   1300 | setorfiscal                              | Setor Fiscal | j90   | 2005-12-02 | Setor FIscal
 
 ```
 
@@ -36,24 +32,11 @@ rotulo      | Setor FIscal
 
 ```sql
 
--[ RECORD 1 ]---------------------------------------
-codcam    | 7866
-nomecam   | j90_codigo                              
-conteudo  | int4                                    
-descricao | Código do Setor Fiscal
-rotulo    | Código do Setor Fiscal
--[ RECORD 2 ]---------------------------------------
-codcam    | 7867
-nomecam   | j90_descr                               
-conteudo  | varchar(40)                             
-descricao | Descrição do Setor Fiscal
-rotulo    | Descrição do Setor Fiscal
--[ RECORD 3 ]---------------------------------------
-codcam    | 7881
-nomecam   | j90_valor                               
-conteudo  | float8                                  
-descricao | Valor
-rotulo    | Valor
+ codcam |                 nomecam                  |                 conteudo                 |         descricao         |          rotulo           
+--------+------------------------------------------+------------------------------------------+---------------------------+---------------------------
+   7866 | j90_codigo                               | int4                                     | Código do Setor Fiscal    | Código do Setor Fiscal
+   7867 | j90_descr                                | varchar(40)                              | Descrição do Setor Fiscal | Descrição do Setor Fiscal
+   7881 | j90_valor                                | float8                                   | Valor                     | Valor
 
 ```
 
