@@ -33,24 +33,11 @@ Foreign-key constraints:
 
 ```sql
 
--[ RECORD 1 ]-----------------------------------------
-codcam    | 8122
-nomecam   | j16_lograd                              
-conteudo  | int4                                    
-descricao | código do logradouro cadastrado no sistema
-rotulo    | Cód. Logradouro
--[ RECORD 2 ]-----------------------------------------
-codcam    | 8123
-nomecam   | j16_bairro                              
-conteudo  | int4                                    
-descricao | Código do bairro
-rotulo    | Cód. do Bairro
--[ RECORD 3 ]-----------------------------------------
-codcam    | 8121
-nomecam   | j16_codigo                              
-conteudo  | int4                                    
-descricao | Código Sequencial do registro
-rotulo    | Código Sequencial
+ codcam |                 nomecam                  |                 conteudo                 |                 descricao                  |      rotulo       
+--------+------------------------------------------+------------------------------------------+--------------------------------------------+-------------------
+   8122 | j16_lograd                               | int4                                     | código do logradouro cadastrado no sistema | Cód. Logradouro
+   8123 | j16_bairro                               | int4                                     | Código do bairro                           | Cód. do Bairro
+   8121 | j16_codigo                               | int4                                     | Código Sequencial do registro              | Código Sequencial
 
 ```
 
