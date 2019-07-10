@@ -54,7 +54,6 @@
 * issporte
 * histocorrenciainsc
 * cgmjuridico
-* issrua
 * isscadsimples
 * issquant
 * issprocesso
