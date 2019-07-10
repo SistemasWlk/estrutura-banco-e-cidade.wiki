@@ -46,7 +46,7 @@
 * cadescrito
 * issruas
 * issbairro
-* ativiprinc
+* ativprinc
 * tabativbaixa
 * tabativ
 * issmatric
