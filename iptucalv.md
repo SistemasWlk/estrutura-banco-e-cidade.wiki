@@ -49,7 +49,7 @@ Foreign-key constraints:
 
 # Exemplo
 
-`select * from socios limit 1`
+`select * from iptucalv limit 1`
 
 ```sql
 
