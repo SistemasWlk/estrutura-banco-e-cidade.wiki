@@ -50,7 +50,7 @@ Foreign-key constraints:
 
 # Exemplo
 
-`select * from issbaseparalizacao limit 1`
+`select * from issbaseparalisacao limit 1`
 
 ```sql
 
