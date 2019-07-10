@@ -38,4 +38,25 @@
 * [trecho](https://github.com/SistemasWlk/estrutura-banco-e-cidade/wiki/35-trecho)
 * [carface](https://github.com/SistemasWlk/estrutura-banco-e-cidade/wiki/36-carface)
 2. Cadastro de empŕesa
-* 
+* ativid
+* atividcbo
+* atividcnae
+* clasativ
+* ativtipo
+* cadescrito
+* issruas
+* issbairros
+* ativiprinc
+* tabativbaixa
+* tabativ
+* issmatric
+* escrito
+* issporte
+* histocorrenciainsc
+* cgmjuridico
+* issrua
+* isscadsimples
+* issquant
+* issprocesso
+* issbaseparalizacao
+* socios
