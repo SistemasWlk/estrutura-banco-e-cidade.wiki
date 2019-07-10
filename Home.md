@@ -60,7 +60,6 @@
 * [socios](https://github.com/SistemasWlk/estrutura-banco-e-cidade/wiki/56-socios)
 3. Débitos de IPTU
 * iptucalc
-* iptumunp
 * iptucale
 * arrematric
 * iptucalv
