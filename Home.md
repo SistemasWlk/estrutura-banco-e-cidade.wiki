@@ -52,7 +52,6 @@
 * issmatric
 * escrito
 * issporte
-* histocorrenciainsc
 * cgmjuridico
 * isscadsimples
 * issquant
