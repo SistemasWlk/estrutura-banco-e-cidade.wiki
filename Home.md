@@ -45,7 +45,7 @@
 * ativtipo
 * cadescrito
 * issruas
-* issbairros
+* issbairro
 * ativiprinc
 * tabativbaixa
 * tabativ
