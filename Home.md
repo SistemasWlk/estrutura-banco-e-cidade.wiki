@@ -70,5 +70,5 @@
 * arrepaga
 * cancdebitosreg
 * cancdebitosprocreg
-* arreinst
+* arreinstit
 * arrenumcgm
