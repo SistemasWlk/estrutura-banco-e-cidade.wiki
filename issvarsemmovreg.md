@@ -41,6 +41,8 @@ Foreign-key constraints:
 
 # Exemplo
 
+`select * from issvarsemmovreg limit 1`
+
 ```sql
 
 -[ RECORD 1 ]----+-----
