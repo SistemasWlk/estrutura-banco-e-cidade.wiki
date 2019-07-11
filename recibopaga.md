@@ -67,3 +67,26 @@ Triggers:
    2129 | k00_numnov                               | int4                                     | Código auxiliar de arrecadacao, gerado na emissão de recibo na consulta geral financeira                   | Codigo Auxiliar
 
 ```
+
+# Exemplo
+
+`select * from recibopaga limit 1`
+
+```sql
+
+-[ RECORD 1 ]----------
+k00_numcgm | 13626
+k00_dtoper | 2011-11-14
+k00_receit | 279
+k00_hist   | 170
+k00_valor  | 47
+k00_dtvenc | 2011-11-16
+k00_numpre | 6508465
+k00_numpar | 1
+k00_numtot | 4
+k00_numdig | 0
+k00_conta  | 0
+k00_dtpaga | 2011-11-16
+k00_numnov | 6513704
+
+```
