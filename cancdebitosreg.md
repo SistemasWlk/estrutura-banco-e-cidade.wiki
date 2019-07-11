@@ -55,6 +55,8 @@ Referenced by:
 
 # Exemplo
 
+`select * from cancdebitosreg limit 1`
+
 ```sql
 
 -[ RECORD 1 ]-+----------------------------------
