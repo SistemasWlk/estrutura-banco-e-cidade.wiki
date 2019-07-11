@@ -41,3 +41,11 @@ Foreign-key constraints:
   18610 | dv12_sequencial                          | int4                                     | Código sequencial dos registros da divida | Código
 
 ```
+
+# Exemplo
+
+`select * from diverimportareg limit 1`
+
+```sql
+
+```
