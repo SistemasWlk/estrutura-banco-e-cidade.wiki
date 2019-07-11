@@ -92,7 +92,7 @@
 * iptunump
 * divida
 * divmatric
-* divinsc
+* divinscr
 * prescrição
 * arreprescr
 * divold
