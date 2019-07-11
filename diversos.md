@@ -75,6 +75,8 @@ Referenced by:
 
 # Exemplo
 
+`select * from diversos limit 1`
+
 ```sql
 
 -[ RECORD 1 ]--+----------------------------------------
