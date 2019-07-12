@@ -93,7 +93,7 @@
 * divida
 * divmatric
 * divinscr
-* prescrição
+* prescricao
 * arreprescr
 * divold
 * inicial
