@@ -72,6 +72,8 @@ Referenced by:
 
 # Exemplo
 
+`select * from processoforo limit 1`
+
 ```sql
 
 -[ RECORD 1 ]-------+---------------
