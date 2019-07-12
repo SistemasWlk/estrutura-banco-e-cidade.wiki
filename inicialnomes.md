@@ -40,7 +40,7 @@ Foreign-key constraints:
 
 # Exemplo
 
-`select * from divinscr limit 1`
+`select * from inicialnomes limit 1`
 
 ```sql
 
