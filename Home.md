@@ -105,6 +105,5 @@
 * processoforoinicial
 * certdiv
 * inicialnumpre
-* arreprescr
 * termodiv
 * termoini
