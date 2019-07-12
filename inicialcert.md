@@ -42,7 +42,7 @@ Triggers:
 
 # Exemplo
 
-`select * from divinscr limit 1`
+`select * from inicialcert limit 1`
 
 ```sql
 
