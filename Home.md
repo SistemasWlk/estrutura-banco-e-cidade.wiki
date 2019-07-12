@@ -103,7 +103,7 @@
 * inicialcert
 * processoforo
 * processoforoinicial
-* certidiv
+* certdiv
 * inicialnumpre
 * arreprescr
 * termodiv
