@@ -107,3 +107,4 @@
 * [inicialnumpre](https://github.com/SistemasWlk/estrutura-banco-e-cidade/wiki/0101-inicialnumpre)
 * [termodiv](https://github.com/SistemasWlk/estrutura-banco-e-cidade/wiki/0102-termodiv)
 * [termoini](https://github.com/SistemasWlk/estrutura-banco-e-cidade/wiki/0103-termoini)
+* [issbase](https://github.com/SistemasWlk/estrutura-banco-e-cidade/wiki/0104-issbase)
