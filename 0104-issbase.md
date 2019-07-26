@@ -66,7 +66,7 @@ Foreign-key constraints:
 
 # Exemplo
 
-'select * from issbase limit 1'
+`select * from issbase limit 1`
 
 ```sql
 
