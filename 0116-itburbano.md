@@ -48,7 +48,7 @@ Foreign-key constraints:
 
 # Exemplo
 
-`select * from cgm limit 1`
+`select * from itburbano limit 1`
 
 ```sql
 
