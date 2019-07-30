@@ -51,7 +51,7 @@ Referenced by:
 
 # Exemplo
 
-`select * from cgm limit 1`
+`select * from autotipo limit 1`
 
 ```sql
 
