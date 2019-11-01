@@ -64,7 +64,7 @@ Referenced by:
 
 # Exemplo
 
-`select * from socios limit 1`
+`select * from iptucalc limit 1`
 
 ```sql
 
